@@ -10,7 +10,7 @@ export function normalizar(texto) {
 export function escaparHTML(texto) {
     return texto
          .replace(/&/g, "&amp;")
-         .replace(/>/g, "&lt;")
+         .replace(/</g, "&lt;")
          .replace(/>/g, "&gt;")
          .replace(/"/g, "&quot;")
          .replace(/'/g, "&#39;");
