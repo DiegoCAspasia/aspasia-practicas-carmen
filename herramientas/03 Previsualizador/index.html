@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de resultados Google</title>
+
+    <!--Enlace al CSS-->
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h1>Simulador de resultados de Google</h1>
+  <p>Comprueba cómo aparecen tu título y descripción en los resultados de búsqueda</p>
+  <div class="contenedor">
+
+    <!--Campo del título-->
+    <label for="titulo">Título SEO</label>
+    <input type="text" id="titulo" placeholder="Escribe el título de tu página">
+    <div class="barra">
+      <div id="progresoTitulo"></div>
+    </div>
+      <p id="contadorTitulo">0 px</p>
+
+    <!--Campo de la URL-->
+    <label for="url">URL:</label>
+    <input type="text" id="url" placeholder="www.ejemplo.com">
+
+    <!--Campo de la descripción-->
+    <label for="descripcion">Meta descripcion:</label>
+    <textarea id="descripcion" placeholder="Escribe la descripción de tu página"></textarea>
+      <div class="barra">
+        <div id="progresoDescripcion"></div>
+      </div> 
+        <p id="contadorDescripcion">0 px</p>
+            
+    <!-- RESULTADOS -->
+    <section class="panel">
+      <div class="panel-title">
+        <h2>Resultado en Google</h2>
+        <p>Previsualizacion teorica de lo que podria mostrar Google.</p>
+      </div>
+
+    <class class="tabs-container">
+
+      <!-- NAVEGACIÓN -->
+      <div class="tabs-nav">
+        <button type="button" class="active" data-tab="desktop" id="desktop-page">
+          Escritorio</button>
+        <button type="button" data-tab="mobile" id="mobile-page">Movil</button>
+      </div>
+              
+      <!-- Simulador único -->
+      <div class="tabs-content">
+          <div class="tab-panel active" id="google-panel">
+            <div class="google-snippet" id="google-snippet">
+              <div class="snippet-header">
+                 <img class="snippet-favicon" 
+                    src="https://www.google.com/s2/favicons?domain=example.com&sz=64" alt="Favicon">
+
+                 <div class="snippet-site">
+                   <div class="snippet-site-name">
+                      ASPASIA</div>
+                    <div class="snippet-url-row">
+                      <span class="snippet-url" id="snippet-url">
+                         https://www.example.com/categoria/pagina</span>
+                      <span class="snippet-menu">⋮</span>
+                    </div>
+                  </div>
+              </div>
+
+                  <h3 class="snippet-title" id="snippet-title">
+                    Este es el título SEO personalizado de tu página</h3>
+                  <div class="snippet-description" id="snippet-description">
+                              Esta es la descripción personalizada que aparecerá debajo
+                                del título en los resultados de búsqueda de Google.
+                  </div>
+            </div>
+          </div>
+       </div>
+    </section>
+  </div>     
+</body>
+
+<!--Enlace a los archivos JavaScript-->
+<script src="funciones.js" type="module" defer></script>
+</html>
